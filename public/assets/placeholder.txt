@@ -1,0 +1,16 @@
+Assets included in the Blue Lightning app:
+
+✅ sandy-plains-logo.png - Sandy Plains Softball logo (included)
+   - Official Sandy Plains Softball logo with red/blue colors
+   - Used on the landing page
+
+✅ softball-field.jpg - Realistic softball field background (included)
+   - Professional softball field illustration with proper perspective
+   - Used as background for the diamond field positions
+
+Optional:
+⭕ lightning-bolt.svg - Lightning bolt icon for additional branding
+   - Simple lightning bolt shape in SVG format
+   - App uses ⚡ emoji as fallback
+
+The app includes graceful fallbacks if any assets are not available.

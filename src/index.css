@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+  }
+}
+
+@layer utilities {
+  .touch-target {
+    @apply min-h-[44px] min-w-[44px];
+  }
+  
+  .btn-primary {
+    @apply bg-navy text-white px-6 py-3 rounded-lg font-bold text-lg touch-target hover:bg-opacity-90 transition-all shadow-lg;
+  }
+  
+  .btn-secondary {
+    @apply bg-columbia-blue text-white px-4 py-2 rounded-md font-semibold touch-target hover:bg-opacity-90 transition-all;
+  }
+  
+  .card {
+    @apply bg-white rounded-xl shadow-lg border-2 border-columbia-blue p-6;
+  }
+  
+  .diamond-position {
+    @apply w-16 h-16 rounded-full border-2 border-navy bg-white flex items-center justify-center text-sm font-bold cursor-pointer hover:bg-columbia-blue hover:text-white transition-all;
+  }
+  
+  .player-chip {
+    @apply w-12 h-12 rounded-full bg-lightning-gold border-2 border-navy flex items-center justify-center text-xs font-bold text-navy cursor-move shadow-lg;
+  }
+  
+  @media print {
+    .no-print {
+      display: none !important;
+    }
+    
+    .print-only {
+      display: block !important;
+    }
+    
+    body {
+      background: white !important;
+      color: black !important;
+    }
+  }
+}
