@@ -38,10 +38,31 @@ export default function PlayerProfile({ player, onClose }) {
         <div className="sticky top-0 bg-white border-b-2 border-columbia-blue p-4 rounded-t-xl">
           <div className="flex items-center justify-between">
             <div className="flex items-center space-x-4">
-              <div className="w-16 h-16 bg-lightning-gold rounded-full border-4 border-navy flex items-center justify-center">
-                <span className="text-xl font-bold text-navy">
-                  {player.name.charAt(0)}
-                </span>
+              <div className="w-16 h-16 relative">
+                <img 
+                  src="/assets/softball-ball.jpg" 
+                  alt="Softball"
+                  className="w-full h-full object-cover rounded-full border-4 border-navy shadow-lg"
+                  onError={(e) => {
+                    e.target.style.display = 'none';
+                    e.target.nextSibling.style.display = 'flex';
+                  }}
+                />
+                {/* Fallback if image fails to load */}
+                <div 
+                  style={{display: 'none'}} 
+                  className="w-full h-full bg-lightning-gold rounded-full border-4 border-navy flex items-center justify-center absolute top-0 left-0"
+                >
+                  <span className="text-xl font-bold text-navy">
+                    {player.name.charAt(0)}
+                  </span>
+                </div>
+                {/* Player initial overlay */}
+                <div className="absolute inset-0 rounded-full bg-black bg-opacity-40 flex items-center justify-center">
+                  <span className="text-xl font-bold text-white drop-shadow-lg">
+                    {player.name.charAt(0)}
+                  </span>
+                </div>
               </div>
               <div>
                 <h2 className="text-2xl font-bold text-navy">{player.name}</h2>

@@ -8,6 +8,10 @@ Assets included in the Blue Lightning app:
    - Professional softball field illustration with proper perspective
    - Used as background for the diamond field positions
 
+✅ softball-ball.jpg - Softball image (included)
+   - Yellow/green softball with red stitching
+   - Used for player avatars in Player Development section
+
 Optional:
 ⭕ lightning-bolt.svg - Lightning bolt icon for additional branding
    - Simple lightning bolt shape in SVG format
